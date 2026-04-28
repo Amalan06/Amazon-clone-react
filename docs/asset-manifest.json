@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Amazon-clone-react/static/css/main.d32d18ad.chunk.css",
+    "main.js": "/Amazon-clone-react/static/js/main.b7978c6f.chunk.js",
+    "main.js.map": "/Amazon-clone-react/static/js/main.b7978c6f.chunk.js.map",
+    "runtime-main.js": "/Amazon-clone-react/static/js/runtime-main.596d4268.js",
+    "runtime-main.js.map": "/Amazon-clone-react/static/js/runtime-main.596d4268.js.map",
+    "static/js/2.956ebf81.chunk.js": "/Amazon-clone-react/static/js/2.956ebf81.chunk.js",
+    "static/js/2.956ebf81.chunk.js.map": "/Amazon-clone-react/static/js/2.956ebf81.chunk.js.map",
+    "static/js/3.c7c329c2.chunk.js": "/Amazon-clone-react/static/js/3.c7c329c2.chunk.js",
+    "static/js/3.c7c329c2.chunk.js.map": "/Amazon-clone-react/static/js/3.c7c329c2.chunk.js.map",
+    "index.html": "/Amazon-clone-react/index.html",
+    "static/css/main.d32d18ad.chunk.css.map": "/Amazon-clone-react/static/css/main.d32d18ad.chunk.css.map",
+    "static/js/2.956ebf81.chunk.js.LICENSE.txt": "/Amazon-clone-react/static/js/2.956ebf81.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.596d4268.js",
+    "static/js/2.956ebf81.chunk.js",
+    "static/css/main.d32d18ad.chunk.css",
+    "static/js/main.b7978c6f.chunk.js"
+  ]
+}
