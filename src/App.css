@@ -1,0 +1,9 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  background-color: #eaeded;
+  min-height: 100vh;
+}
