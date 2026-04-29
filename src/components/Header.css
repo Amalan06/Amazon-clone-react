@@ -8,15 +8,17 @@
   z-index: 100;
 }
 
-.header__logoLink {
-  display: flex;
-  align-items: center;
+.header__brandLink {
+  color: white;
+  text-decoration: none;
 }
 
-.header__logo {
-  width: 100px;
-  object-fit: contain;
-  margin: 18px 20px 0 20px;
+.header__brand {
+  font-size: 22px;
+  font-weight: 800;
+  margin-left: 20px;
+  margin-right: 24px;
+  white-space: nowrap;
 }
 
 .header__search {
@@ -88,8 +90,8 @@
     display: none;
   }
 
-  .header__logo {
-    width: 80px;
+  .header__brand {
+    font-size: 16px;
     margin-left: 10px;
     margin-right: 10px;
   }

@@ -5,13 +5,19 @@ import Product from "../components/Product";
 function Home() {
   return (
     <div className="home">
+      <div className="home__disclaimer">
+        Educational React demo only. This project is not affiliated with Amazon,
+        does not collect login information, and does not process real purchases.
+      </div>
+
       <div className="home__container">
         <section className="home__hero">
           <div className="home__heroText">
-            <p>Amazon Clone</p>
-            <h1>Shop deals across tech, home, gaming, and everyday essentials.</h1>
+            <p>React Storefront Demo</p>
+            <h1>Responsive ecommerce interface built with React.</h1>
             <span>
-              A polished React practice project built to look like a modern ecommerce homepage.
+              A personal frontend project showcasing reusable components,
+              routing, cart state, and dynamic subtotal calculation.
             </span>
           </div>
         </section>
@@ -19,7 +25,7 @@ function Home() {
         <div className="home__row">
           <Product
             id="1"
-            title="Apple AirPods Pro Wireless Earbuds with Noise Cancellation"
+            title="Wireless Earbuds with Noise Cancellation"
             price={249.99}
             rating={5}
             image="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80"

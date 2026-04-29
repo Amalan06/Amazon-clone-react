@@ -3,6 +3,15 @@
   min-height: 100vh;
 }
 
+.home__disclaimer {
+  background-color: #fff3cd;
+  color: #533f03;
+  text-align: center;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-bottom: 1px solid #ffeeba;
+}
+
 .home__container {
   max-width: 1500px;
   margin-left: auto;

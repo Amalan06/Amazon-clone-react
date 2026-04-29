@@ -3,43 +3,39 @@ import "./Login.css";
 import { Link } from "react-router-dom";
 
 function Login() {
-  const goToAmazon = () => {
-    window.location.href = "https://www.amazon.ca/";
-  };
-
   return (
     <div className="login">
-      <Link to="/">
-        <img
-          className="login__logo"
-          src="https://pngimg.com/uploads/amazon/amazon_PNG11.png"
-          alt="Amazon logo"
-        />
+      <Link to="/" className="login__brandLink">
+        React Storefront Demo
       </Link>
 
       <div className="login__container">
-        <h1>Sign in</h1>
-
-        <form>
-          <h5>Email or mobile phone number</h5>
-          <input type="email" placeholder="Demo only" />
-
-          <h5>Password</h5>
-          <input type="password" placeholder="Demo only" />
-
-          <button type="button" className="login__signInButton">
-            Demo Sign In
-          </button>
-        </form>
+        <h1>Demo Project Information</h1>
 
         <p>
-          This is a React practice project and not a real shopping website. Do
-          not enter real Amazon passwords here.
+          This page is part of a personal React ecommerce interface project.
+          It is not a real store and does not collect account details,
+          passwords, payments, or personal information.
         </p>
 
-        <button onClick={goToAmazon} className="login__registerButton">
-          Continue to real Amazon
-        </button>
+        <p>
+          The project demonstrates frontend routing, reusable components,
+          basket state management, add/remove cart actions, and dynamic subtotal
+          calculation.
+        </p>
+
+        <Link to="/" className="login__button">
+          Return to Demo Storefront
+        </Link>
+
+        <a
+          className="login__secondaryButton"
+          href="https://github.com/Amalan06/Amazon-clone-react"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View Source Code
+        </a>
       </div>
     </div>
   );
